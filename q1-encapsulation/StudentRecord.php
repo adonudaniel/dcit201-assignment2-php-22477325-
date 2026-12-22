@@ -13,5 +13,18 @@ class StudentRecord {
         }
         $this->setName($name);
     }
+ public function setName(string $name): void {
+        $trimmed = trim($name);
+        if ($trimmed === '') {
+            throw new InvalidArgumentException("Name cannot be empty.");
+        }
+        $this->name = $trimmed;
+    }
 
+    public function getName(): string {
+        return $this->name;
+    }
+
+    
+}
    
