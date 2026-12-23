@@ -39,4 +39,11 @@ class FoodItem extends Product {
         return parent::getSummary() . " | Expires: " . $this->expiryDate;
     }
 }
-
+class ElectronicItem extends Product{
+     public function __construct(string $name, float $price, string $sku, protected int $warrantyMonths ){
+        parent::construct($name, $price, $sku);
+     } 
+      public function getSummary(): string {
+        return parent::getSummary() . "-Warranty: " . $this->$warrantyMonths . "monyths";
+}
+}
