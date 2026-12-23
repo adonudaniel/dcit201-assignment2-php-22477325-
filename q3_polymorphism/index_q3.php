@@ -1,7 +1,7 @@
 <?php
 // Name: Xixeshi-Adonu Daniel | Student ID: 22477325 | Question 3
 declare(strict_types=1);
-require_once "Payment";
+require_once "Payment.php";
 $amount = 200.00;
 
 // 1. Puting one of each payment method in an array
