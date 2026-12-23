@@ -23,4 +23,20 @@ class Product {
         $this->price -= $discountAmount;
     }
 }
+class FoodItem extends Product {
+    public function __construct(string $name, float $price, string $sku, private string $expiryDate) {
+        $date = DateTime::createFromFormat('Y-m-d', $expiryDate);
+        if (!$date || $date->format("Y-m-d") !==$expiryDate) {
+            throw new InvalidArgumentException("Expiry Date must be in the format Y-m-d e.g. 2027-01-01");
+        }
+        parent::__construct($name, $price, $sku);
+    }
+
+    public function isExpired(string $today): bool {
+        return $this->expiryDate < $today;
+    }
+     public function getSummary(): string {
+        return parent::getSummary() . " | Expires: " . $this->expiryDate;
+    }
+}
 
