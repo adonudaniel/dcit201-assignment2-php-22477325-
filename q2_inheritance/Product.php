@@ -41,15 +41,15 @@ class FoodItem extends Product {
 }
 class ElectronicItem extends Product{
      public function __construct(string $name, float $price, string $sku, protected int $warrantyMonths ){
-        parent::construct($name, $price, $sku);
+        parent::__construct($name, $price, $sku);
      } 
       public function getSummary(): string {
-        return parent::getSummary() . "-Warranty: " . $this->$warrantyMonths . "monyths";
+        return parent::getSummary() . "-Warranty: " . $this->warrantyMonths . "months";
 }
 }
 class SmartPhone extends ElectronicItem {
-     public function __construct(string $name, float $price, string $sku, int $warrantyMonths ,$storageGB){
-        parent::construct($name, $price, $sku, $warrantyMonths);
+     public function __construct(string $name, float $price, string $sku, int $warrantyMonths ,protected int $storageGB){
+        parent::__construct($name, $price, $sku, $warrantyMonths);
      }
     public function getSummary(): string {
         return parent::getSummary() . "-Storage: " . $this->storageGB . "GB";
