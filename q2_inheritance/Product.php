@@ -1,5 +1,5 @@
 <?php
-// Name: Xixeshi-Adonu Daniel | Student ID: 22477325 | Question 1
+// Name: Xixeshi-Adonu Daniel | Student ID: 22477325 | Question 2
 declare(strict_types=1);
 
 class Product {
