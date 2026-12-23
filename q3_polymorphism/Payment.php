@@ -7,4 +7,12 @@ enum Network: string
     case Telecel ='Telecel';
     case AirtelTigo = 'AirtelTigo';
 }
+// interface
+interface PaymentMethod
+{
+    public function getName(): string;
+
+    public function getFee(float $amount): float;
+}
+
 
