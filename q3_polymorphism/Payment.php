@@ -78,7 +78,20 @@ class BankTransfer implements PaymentMethod
         return 3.50;
     }
 }
+function checkout(PaymentMethod $method, float $amount): string
+{
+    $name = $method->getName();
+    $fee = $method->getFee($amount);
+    $total = $amount + $fee;
 
+    return sprintf(
+        "Amount: GHS %.2f | Payment Method: %s | Fee: GHS %.2f | Total: GHS %.2f",
+        $amount,
+        $name,
+        $fee,
+        $total
+    );
+}
 
 
 
