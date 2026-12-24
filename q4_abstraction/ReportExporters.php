@@ -42,3 +42,43 @@ abstract class ReportExporter implements Exportable {
         return implode("\n", $lines);
     }
 }
+class CsvExporter extends ReportExporter
+{
+    public function getFileExtension(): string
+    {
+        return 'csv';
+    }
+
+    protected function formatHeader(array $columns): string
+    {
+        return implode(',', $columns);
+    }
+
+    protected function formatRow(array $row): string
+    {
+        return implode(',', $row);
+    }
+}
+class MarkdownExporter extends ReportExporter{
+    public function getFileExtension(): string
+    {
+        return 'md';
+    }
+
+    protected function formatTitle(): string
+    {
+        return "# {$this->title}";
+    }
+
+    protected function formatHeader(array $columns): string
+    {
+        $header = '| ' . implode(' | ', $columns) . ' |';
+        $separator = '| ' . implode(' | ', array_fill(0, count($columns), '---')) . ' |';
+
+        return $header . "\n" . $separator;
+    }
+     protected function formatRow(array $row): string
+    {
+        return '| ' . implode(' | ', $row) . ' |';
+    }
+}
