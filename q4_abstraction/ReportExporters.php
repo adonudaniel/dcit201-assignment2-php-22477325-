@@ -82,3 +82,16 @@ class MarkdownExporter extends ReportExporter{
         return '| ' . implode(' | ', $row) . ' |';
     }
 }
+ function saveReport(Exportable $e, array $rows, string $basename): string{
+
+    $dir = 'output';
+
+    if (!is_dir($dir)) {
+        mkdir($dir, 0777, true);
+    }
+
+    $filepath = "{$dir}/{$basename}.{$e->getFileExtension()}";
+    file_put_contents($filepath, $e->export($rows));
+
+    return $filepath;
+}
