@@ -23,7 +23,7 @@ abstract class ReportExporter implements Exportable {
       protected function formatFooter(int $count): string{
         return "Total records: {$count} | " . $this->stamp($this->date);
      }
-     final public function export(array $rows){
+     final public function export(array $rows): string{
   if (empty($rows)) {
             return $this->title . "\n" . $this->formatFooter(0);
         }
