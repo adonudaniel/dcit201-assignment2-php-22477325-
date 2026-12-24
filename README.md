@@ -2,6 +2,84 @@
 a.Xixeshi-Adonu Daniel 22477325
 b.https://github.com/adonudaniel/dcit201-assignment2-php-22477325-.git
 c.
+### 	how to run each question; 
+## Question1
+Click on the assihgnment2 folder to open it
+whiles in the folder open a new terminal and type in
+"cd q1-encapsulation"and press enter to locate the file then type
+"php index.php" to run the code
+
+## Question2
+Click on the assihgnment2 folder to open it
+whiles in the folder open a new terminal and type in
+"cd q2_encapsulation"and press enter to locate the file then type
+"php index_q2.php" to run the code
+
+## Question3
+Click on the assihgnment2 folder to open it
+whiles in the folder open a new terminal and type in
+"cd q3_polymorphism"and press enter to locate the file then type
+"php index_q3.php" to run the code
+
+## Question4
+Click on the assihgnment2 folder to open it
+whiles in the folder open a new terminal and type in
+"cd q4_abstraction"and press enter to locate the file then type
+"php index_q4.php" to run the code
+
+
+
+d.
+### Question1 Output
+Oba Spaghetti (OS-002) - GHS $140.00 | Expires: 2027-01-16
+Ideal Milk (IM-004) - GHS $200.00 | Expires: 2026-12-18
+Smart Watch360 (EW-0011) - GHS $210.00-Warranty: 9months
+Tecno Spark 40 (ST-0890) - GHS $5400.00-Warranty: 12months-Storage: 512GB
+Spaghetti Expired?No
+Milk Expired?Yes
+After 20percent discount 
+Tecno Spark 40 (ST-0890) - GHS $4320.00-Warranty: 12months-Storage: 512GBis SmartPhone instanceof Product?Yes
+The Parent class of SmartPhone is : ElectronicItem
+
+### Question2 Output
+Oba Spaghetti (OS-002) - GHS $140.00 | Expires: 2027-01-16
+Ideal Milk (IM-004) - GHS $200.00 | Expires: 2026-12-18
+Smart Watch360 (EW-0011) - GHS $210.00-Warranty: 9months
+Tecno Spark 40 (ST-0890) - GHS $5400.00-Warranty: 12months-Storage: 512GB
+Spaghetti Expired?No
+Milk Expired?Yes
+After 20percent discount 
+Tecno Spark 40 (ST-0890) - GHS $4320.00-Warranty: 12months-Storage: 512GBis SmartPhone instanceof Product?Yes
+The Parent class of SmartPhone is : ElectronicItem
+
+### Question3 Output
+Amount: GHS 200.00 | Payment Method: MTN Mobile Money (0593674189) | Fee: GHS 2.00 | Total: GHS 202.00
+Amount: GHS 200.00 | Payment Method: XXXXXXXXXXXX0366 | Fee: GHS 5.00 | Total: GHS 205.00
+Amount: GHS 200.00 | Payment Method: Cash | Fee: GHS 0.00 | Total: GHS 200.00
+Amount: GHS 200.00 | Payment Method: GCB Bank | Fee: GHS 3.50 | Total: GHS 203.50
+Total Fees: GHS 10.50
+
+Rejected invalid Mobile Money number: Phone number must be 10 digits starting with 0.
+
+
+## Question4 Output
+=== CSV EXPORT ===
+2026-12-27
+ID,Name,Score
+13301,Ramzy Man,88
+13302,Kwame Owusu,92
+13303,Cynthia Ofori,79
+Total records: 3 | Generated onCSCD 301 Lab Scores
+
+=== MARKDOWN EXPORT ===
+2026-12-27
+| ID | Name | Score |
+| --- | --- | --- |
+| 13301 | Ramzy Man | 88 |
+| 13302 | Kwame Owusu | 92 |
+| 13303 | Cynthia Ofori | 79 |
+Total records: 3 | Generated onCSCD 301 Lab Scores
+
 
 
 e.
